@@ -23,7 +23,7 @@ This improves performance when used with multi-threading.
 
 ## Requirements
 
-- Ruby >= 3.0.0
+- Ruby >= 3.3.0
 - execjs ~> 2.0
 
 ## Installation
